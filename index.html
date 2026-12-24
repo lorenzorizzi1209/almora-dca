@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Almora — Disturbi alimentari, cura integrata | Verona e online</title>
+<meta name="description" content="Almora, gruppo di professionisti specializzati in disturbi alimentari, con la dietista Sofia Fenzi. In studio a Verona o online. Prima videochiamata conoscitiva gratuita.">
+<link rel="canonical" href="https://almora-dca.it/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Almora">
+<meta property="og:url" content="https://almora-dca.it/">
+<meta property="og:title" content="Almora — Dai disturbi alimentari si può guarire">
+<meta property="og:description" content="Almora, gruppo di professionisti specializzati in disturbi alimentari, con la dietista Sofia Fenzi. In studio a Verona o online. Prima videochiamata conoscitiva gratuita.">
+<meta property="og:image" content="https://sofiafenzidietista.it/images/foto-profilo.webp">
+<meta name="theme-color" content="#F5EEFB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,100;1,9..144,400..600,100&family=Nunito:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+  :root{
+    /* base calda + lilla, il colore simbolo dei DCA */
+    --cream:#FFFFFF;
+    --white:#FFFFFF;
+    --lav-50:#F5EEFB;
+    --lav-100:#E9DDF4;
+    --lav-200:#D6C0E8;
+    --lav-400:#A877C2;
+    --plum:#6C2D88;
+    --plum-dark:#521F69;
+    --night:#2C1238;
+    --blush:#EFE4F7;
+    --nutri-bg:#DCEDE9;
+    --nutri-ink:#36736E;
+    --psy-bg:#E3E9F9;
+    --psy-ink:#475E93;
+    --eyebrow:#9659B2;
+    --ink:#221B2A;
+    --ink-soft:#4A3F55;
+    --line:#EAE1F2;
+    --shadow:0 18px 40px -26px rgba(108,45,136,.35);
+    --shadow-lg:0 30px 60px -30px rgba(108,45,136,.5);
+    --serif:"Fraunces", Georgia, serif;
+    --sans:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:var(--sans);font-size:17px;font-weight:500;line-height:1.7;color:var(--ink);background:var(--cream);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img,svg{display:block;max-width:100%}
+  a{color:var(--plum)}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);line-height:1.15;font-variation-settings:"SOFT" 100,"WONK" 0;text-wrap:balance}
+  .about .intro,.quote,.pcard p,.dot,.logo{font-variation-settings:"SOFT" 100,"WONK" 0}
+  h1{font-size:clamp(2.2rem,4.6vw,3.3rem);letter-spacing:-.01em}
+  h2{font-size:clamp(1.7rem,3vw,2.3rem)}
+  h3{font-size:1.2rem;font-family:var(--sans);font-weight:800;letter-spacing:0;line-height:1.3;font-variation-settings:normal}
+  h1 i,h2 i{color:var(--plum)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .narrow{max-width:680px;margin:0 auto}
+  section{padding:96px 0;scroll-margin-top:70px;position:relative}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--eyebrow);margin-bottom:16px}
+  .kicker::before,.kicker::after{content:"";width:18px;height:1px;background:var(--lav-400)}
+  .head{text-align:center;max-width:640px;margin:0 auto 56px}
+  .head p{margin-top:14px;color:var(--ink-soft)}
+  .ico{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 32px;border-radius:999px;border:0;color:#fff;font:700 1rem var(--sans);text-decoration:none;cursor:pointer;background:var(--plum);box-shadow:0 14px 30px -14px rgba(108,45,136,.7);transition:transform .25s,box-shadow .25s}
+  .btn:hover{background:var(--plum-dark);transform:translateY(-2px);box-shadow:0 20px 36px -14px rgba(108,45,136,.75)}
+  .btn .ico{width:22px;height:22px}
+
+  /* header: trasparente sulla hero, solido scorrendo */
+  header{position:fixed;top:0;left:0;right:0;z-index:30;transition:background .3s,box-shadow .3s}
+  header.scrolled{background:rgba(251,248,245,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--serif);font-size:1.65rem;line-height:1}
+  .logo svg{width:32px;height:32px}
+  .nav ul{display:flex;gap:30px;list-style:none}
+  .nav ul a{text-decoration:none;color:var(--ink);font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;position:relative;padding:6px 0}
+  .nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--plum);transform:scaleX(0);transition:transform .25s}
+  .nav ul a:hover::after{transform:scaleX(1)}
+  .burger{display:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--lav-50);cursor:pointer;position:relative;flex:none}
+  .burger span{position:absolute;left:13px;right:13px;height:2px;border-radius:2px;background:var(--plum);transition:transform .3s,opacity .2s}
+  .burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+  header.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  header.open .burger span:nth-child(2){opacity:0}
+  header.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* hero */
+  .hero{padding:150px 0 150px;text-align:center;overflow:hidden;
+    background:
+      radial-gradient(ellipse 50% 60% at 10% 20%, rgba(214,192,232,.75), transparent 70%),
+      radial-gradient(ellipse 45% 55% at 92% 30%, rgba(233,221,244,.95), transparent 70%),
+      var(--lav-50)}
+  .hero .wrap{position:relative;z-index:1}
+  .portrait{position:relative;width:250px;height:250px;margin:0 auto 34px}
+  .portrait::before{content:"";position:absolute;inset:-16px;border-radius:46% 54% 52% 48% / 55% 45% 55% 45%;background:linear-gradient(140deg,var(--lav-200),var(--lav-100));animation:morph 14s ease-in-out infinite;opacity:.9}
+  .portrait::after{content:"";position:absolute;inset:-34px;border-radius:50%;border:1px dashed var(--lav-400);opacity:.55;animation:spin 60s linear infinite}
+  .portrait img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:50% 50% 46% 54% / 52% 48% 52% 48%;box-shadow:var(--shadow-lg);background:var(--lav-100)}
+  @keyframes morph{0%,100%{border-radius:46% 54% 52% 48% / 55% 45% 55% 45%}50%{border-radius:58% 42% 44% 56% / 46% 58% 42% 54%}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .hero h1{max-width:760px;margin:0 auto}
+  .hero .sub{margin:18px auto 0;max-width:520px;font-size:1.18rem;font-weight:500;color:var(--ink-soft)}
+  .hero .btn{margin-top:34px}
+  .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px;fill:var(--cream)}
+
+  /* chi siamo */
+  .about{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center;text-align:left}
+  .about .kicker{grid-column:1/-1;justify-self:center;margin-bottom:-36px}
+  .about .intro{font-family:var(--serif);font-size:2rem;line-height:1.25;color:var(--ink);margin:0}
+  .about .intro em{display:block;margin-top:14px;color:var(--plum);font-style:italic}
+  .about-body{border-left:2px solid var(--lav-200);padding:6px 0 6px 32px}
+  .about-body p{color:var(--ink-soft);font-size:1.05rem}
+  .about-body p+p{margin-top:16px}
+  .about-body .where{font-size:.92rem;font-weight:700;color:var(--eyebrow);letter-spacing:.01em}
+  .about strong{color:var(--ink);font-weight:700}
+  .role strong{color:var(--ink);font-weight:800}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:96px auto 0}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+  .card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--plum)}
+  .chip{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);background:var(--lav-50);border:1px solid var(--lav-100);padding:5px 12px;border-radius:999px;margin-bottom:16px}
+  .role{padding:34px 32px;border:0;box-shadow:none}
+  .role::before{display:none}
+  .role.nutri{background:var(--nutri-bg)}
+  .role.psico{background:var(--psy-bg)}
+  .role.nutri .chip{color:var(--nutri-ink)}
+  .role.psico .chip{color:var(--psy-ink)}
+  .role.nutri .sub{color:var(--nutri-ink)}
+  .role.psico .sub{color:var(--psy-ink)}
+  .role .chip{background:#fff;border:0}
+  .card.role h3{font-size:1.8rem;line-height:1.15}
+  .role .sub{font-size:.98rem;font-weight:500;font-style:italic;color:var(--plum);margin:2px 0 12px}
+  .role p:not(.sub){color:var(--ink-soft);font-size:1rem}
+  .role p:not(.sub)+p{margin-top:12px}
+  .quote{margin:56px auto 0;text-align:center;font-family:var(--serif);font-size:1.4rem;font-style:italic;color:var(--plum)}
+
+  /* cosa curiamo */
+  .soft{background:var(--lav-50);overflow:hidden}
+  .soft::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;left:-160px;bottom:-180px;background:radial-gradient(circle,rgba(214,192,232,.55),transparent 70%)}
+  .soft .wrap{position:relative}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card h3{font-size:1.18rem}
+  .cure h3{margin-bottom:12px}
+  .mind{max-width:780px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;-webkit-mask-image:radial-gradient(ellipse 56% 54% at 50% 50%,#000 76%,transparent 100%);mask-image:radial-gradient(ellipse 56% 54% at 50% 50%,#000 76%,transparent 100%)}
+  .mind .row{display:flex;justify-content:space-between;align-items:baseline;white-space:nowrap;gap:.45em}
+  .mind span{display:inline-block;font-family:var(--serif);font-style:italic;line-height:1.3;font-variation-settings:"SOFT" 100,"WONK" 0;transform:rotate(var(--r,0deg));animation:jit 5s ease-in-out infinite}
+  .mind .b{font-size:1.75rem;color:var(--plum)}
+  .mind .b.h1{color:var(--plum)}
+  .mind .b.h2{color:var(--eyebrow)}
+  .mind .b.h3{color:var(--plum-dark)}
+  .mind .b.h4{color:var(--lav-400)}
+  .mind .m{font-size:1.3rem;color:var(--eyebrow)}
+  .mind .s{font-size:1.12rem;color:var(--ink-soft)}
+  .mind .f{font-size:1.12rem;color:#9a6bb5}
+  .no-js .mind span,.mind:not(.drawn) span{margin:4px 10px}
+  @keyframes jit{0%,100%{transform:rotate(var(--r,0deg))}50%{transform:translateY(-3px) rotate(calc(var(--r,0deg) + 1.5deg))}}
+  .reframe{text-align:center;margin:44px auto 0;font-size:1.15rem;font-weight:800;color:var(--ink)}
+  .kinds{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);max-width:900px;margin:40px auto 0;border-top:1px solid var(--lav-200);border-bottom:1px solid var(--lav-200)}
+  .kinds li{padding:18px 20px;text-align:center}
+  .kinds li+li{border-left:1px solid var(--lav-200)}
+  .kinds b{display:block;font-weight:800;color:var(--plum-dark);margin-bottom:2px}
+  .kinds span{font-size:.92rem;color:var(--ink-soft)}
+  @media (prefers-reduced-motion:reduce){.mind span{animation:none}}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+  .tags span{font-size:.8rem;font-weight:600;color:var(--plum-dark);background:var(--lav-50);padding:3px 10px;border-radius:999px}
+  .card p{font-size:1rem;color:var(--ink-soft)}
+
+  /* come iniziare: sentiero */
+  .path{position:relative;max-width:720px;margin:0 auto}
+  .path-line{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+  .path-line path{fill:none;stroke-linecap:round}
+  .path-line .track{stroke:rgba(106,74,140,.3);stroke-width:4;stroke-dasharray:.1 11}
+  .path-line .progress{stroke:url(#grad);stroke-width:3.5;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 5px rgba(106,74,140,.45))}
+  .pstep{display:flex;align-items:center;gap:26px;min-height:64px;margin-bottom:90px;position:relative}
+  .pstep.right{flex-direction:row-reverse;text-align:right}
+  .dot{position:relative;z-index:1;flex:0 0 50px;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--white);border:2px solid var(--lav-200);color:var(--ink-soft);font-family:var(--serif);font-size:1.3rem;transition:background .5s,color .5s,border-color .5s,box-shadow .5s,transform .5s}
+  .dot.reached{background:var(--plum);border-color:var(--plum);color:#fff;box-shadow:0 0 0 8px rgba(169,139,203,.22),0 8px 18px rgba(108,45,136,.3);transform:scale(1.05)}
+  .pstep small,.pcard small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--plum);margin-bottom:4px}
+  .pstep h3{font-size:1.15rem;margin-bottom:2px}
+  .pstep p{font-size:1rem;color:var(--ink-soft);max-width:420px}
+  .pend{display:flex;flex-direction:column;align-items:center;position:relative}
+  .dot.big{flex-basis:80px;width:80px;height:80px}
+  .dot.big.reached{box-shadow:0 0 0 14px rgba(169,139,203,.2),0 10px 24px rgba(108,45,136,.35)}
+  .dot.big svg{width:36px;height:36px;stroke:currentColor;fill:none;stroke-width:1.8}
+  .pcard{position:relative;z-index:1;margin-top:34px;opacity:.55;transform:translateY(14px);transition:opacity .7s,transform .7s;padding:26px 38px;border-radius:20px;text-align:center;color:#fff;background:var(--plum);box-shadow:var(--shadow-lg)}
+  .pcard.reached{opacity:1;transform:none}
+  .pcard small{color:var(--lav-200)}
+  .pcard p{font-family:var(--serif);font-size:1.25rem;line-height:1.35;color:#fff}
+
+  /* prezzi */
+  .prices-head{text-align:center;margin:150px 0 56px;scroll-margin-top:90px}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:960px;margin:0 auto}
+  .pc{position:relative;border-radius:26px;padding:22px 24px 24px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;overflow:hidden;transition:transform .3s,box-shadow .3s}
+  .pc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .pc .chip{background:#fff;border:0;margin-bottom:14px}
+  .pc h3{font-size:1.25rem;line-height:1.2}
+  .pc .dur{font-size:.95rem;color:var(--ink-soft);margin-top:4px}
+  .pc .amount{font-family:var(--sans);font-weight:900;font-size:2.9rem;line-height:1;letter-spacing:-.02em;margin-top:auto;padding-top:16px}
+  .pc.nutri{background:var(--nutri-bg)}
+  .pc.nutri .amount,.pc.nutri .chip{color:var(--nutri-ink)}
+  .pc.psico{background:var(--psy-bg)}
+  .pc.psico .amount,.pc.psico .chip{color:var(--psy-ink)}
+  .pc.free{color:#fff;background:var(--plum);box-shadow:var(--shadow-lg);scroll-margin-top:100px}
+  .pc.free::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-80px;top:-100px;background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%)}
+  .pc.free .chip{color:var(--plum-dark)}
+  .pc.free h3,.pc.free .amount{color:#fff}
+  .pc.free .dur{color:rgba(255,255,255,.9)}
+  .pc.free .btn{width:100%;margin-top:16px;padding:0 16px;background:#fff;color:var(--plum-dark);box-shadow:0 14px 28px -14px rgba(0,0,0,.45)}
+  .tax{grid-column:1/-1;display:flex;align-items:center;gap:22px;border-radius:26px;padding:18px 26px;background:var(--lav-50);border:1px solid var(--lav-100)}
+  .tax b.pct{flex:0 0 72px;width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:var(--plum);color:#fff;font-weight:900;font-size:1.5rem;box-shadow:0 10px 24px -12px rgba(108,45,136,.6)}
+  .tax h3{font-size:1.15rem;margin-bottom:4px}
+  .tax p{font-size:.97rem;color:var(--ink-soft)}
+  .prices-note{text-align:center;margin-top:18px;font-size:.95rem;color:var(--ink-soft)}
+
+  /* faq */
+  .enough{max-width:560px;margin:44px auto 0;text-align:center;font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.4;color:var(--plum);font-variation-settings:"SOFT" 100,"WONK" 0;text-wrap:balance}
+  .faq{background:var(--lav-50)}
+  .faq-more{text-align:center;margin-top:28px;color:var(--ink-soft)}
+  .faq-more p{margin-bottom:14px}
+  .faq-list{display:grid;gap:12px}
+  details{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:0 24px;transition:border-color .25s,box-shadow .25s}
+  details[open]{border-color:var(--lav-200);box-shadow:var(--shadow)}
+  summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:700;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:0;top:50%;width:30px;height:30px;margin-top:-15px;border-radius:50%;display:grid;place-items:center;background:var(--lav-100);font-size:1.3rem;font-weight:400;line-height:1;color:var(--plum);transition:transform .25s,background .25s}
+  details[open] summary::after{transform:rotate(45deg);background:var(--lav-100)}
+  details p{padding-bottom:20px;color:var(--ink-soft)}
+
+  /* contatti + footer: fascia scura */
+  .dark{background:var(--night);color:rgba(255,255,255,.9);padding:110px 0 0;position:relative;overflow:hidden}
+  .dark::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-200px;top:-160px;background:radial-gradient(circle,rgba(150,89,178,.4),transparent 70%)}
+  .dark .wave-top{position:absolute;top:-1px;left:0;width:100%;height:80px;fill:var(--lav-50);transform:rotate(180deg)}
+  .dark .wrap{position:relative}
+  .contacts-grid{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:start}
+  .dark h2{color:#fff;font-size:2rem}
+  .contacts{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:24px}
+  .contacts small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lav-200);margin-bottom:6px}
+  .contacts a{color:#fff;font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);word-break:break-word;transition:border-color .2s}
+  .contacts a:hover{border-color:#fff}
+  .sos{margin-top:48px;padding:18px 22px;border-radius:16px;background:rgba(255,255,255,.07);font-size:.95rem}
+  .sos b{color:#fff}
+  footer{margin-top:56px;padding:24px 0 30px;border-top:1px solid rgba(255,255,255,.12);font-size:.86rem;color:rgba(255,255,255,.75);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a{color:#fff}
+  .logo.light{color:#fff;font-size:1.4rem}
+
+  /* comparsa morbida allo scorrimento */
+  .js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  .js .reveal.d1{transition-delay:.12s}.js .reveal.d2{transition-delay:.24s}
+  .js .hero .rise{opacity:0;transform:translateY(20px);animation:rise .9s ease forwards}
+  .hero .rise:nth-child(2){animation-delay:.15s}.hero .rise:nth-child(3){animation-delay:.3s}.hero .rise:nth-child(4){animation-delay:.45s}
+  @keyframes rise{to{opacity:1;transform:none}}
+
+  @media (max-width:900px){
+    .burger{display:block}
+    .nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px 24px 20px;background:rgba(255,255,255,.98);box-shadow:0 18px 30px -18px rgba(44,18,56,.25);border-top:1px solid var(--lav-100);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+    header.open .nav ul{opacity:1;visibility:visible;transform:none}
+    header.open{background:#fff;box-shadow:0 1px 0 var(--lav-100)}
+    .nav ul li+li{border-top:1px solid var(--lav-100)}
+    .nav ul a{display:block;padding:16px 4px;font-size:.82rem}
+    .nav ul a::after{display:none}
+    .cards{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+    .prices{grid-template-columns:1fr 1fr;max-width:560px}
+    .pc.free{grid-column:1/-1}
+    .contacts-grid{grid-template-columns:1fr;gap:22px}
+    .contacts{grid-template-columns:1fr;gap:20px}
+  }
+  @media (max-width:640px){
+    body{font-size:16.5px}
+    section{padding:64px 0}
+    .wrap{padding:0 20px}
+    .nav{height:64px}
+    .head{margin-bottom:36px}
+    .hero{padding:104px 0 110px}
+    .portrait{width:200px;height:200px;margin-bottom:30px}
+    .portrait::after{inset:-26px}
+    .hero h1{font-size:min(1.8rem,8vw);line-height:1.2}
+    .hero .sub{font-size:1.05rem}
+    .hero .btn{width:100%;padding:0 16px;font-size:.96rem;gap:8px}
+    .wave{height:50px}
+    .about{grid-template-columns:1fr;gap:28px}
+    .about .kicker{margin-bottom:-12px}
+    .about .intro{font-size:1.5rem;line-height:1.28}
+    .about .intro em{margin-top:10px}
+    .about-body{padding:2px 0 2px 20px}
+    .about-body p{font-size:1rem}
+    .about-body p+p{margin-top:14px}
+    h2{font-size:1.65rem}
+    .duo{grid-template-columns:1fr;gap:14px;margin-top:64px}
+    .role{padding:26px 22px}
+    .card.role h3{font-size:1.55rem}
+    .quote{font-size:1.15rem;margin-top:40px}
+    .cards{gap:14px}
+    .card{padding:24px 22px}
+    .card h3{font-size:1.12rem}
+    .pstep{gap:16px;margin-bottom:76px}
+    .pstep h3{font-size:1.05rem}
+    .pstep p{font-size:.97rem}
+    .dot{flex-basis:44px;width:44px;height:44px}
+    .pcard{padding:22px 22px}
+    .pcard p{font-size:1.05rem}
+    .prices-head{margin:104px 0 40px}
+    .prices{gap:12px}
+    .pc{padding:16px 16px 18px;border-radius:22px}
+    .pc .chip{margin-bottom:10px;font-size:.62rem;padding:4px 10px}
+    .pc h3{font-size:1.05rem}
+    .pc .dur{font-size:.88rem}
+    .pc .amount{font-size:2.3rem;padding-top:12px}
+    .pc.free .amount{font-size:2.6rem}
+    .tax{flex-direction:row;gap:14px;padding:16px 16px;border-radius:22px}
+    .tax b.pct{flex-basis:56px;width:56px;height:56px;font-size:1.05rem}
+    .tax h3{font-size:1.02rem}
+    .tax p{font-size:.9rem}
+    details{padding:0 18px}
+    .mind .b{font-size:1.24rem;font-weight:600}
+    .mind .b.h4{color:var(--plum)}
+    .mind .m{font-size:.86rem;opacity:.8}
+    .mind .s,.mind .f{font-size:.8rem;opacity:.7}
+    .mind .row{gap:.35em}
+    .reframe{font-size:1.02rem;margin-top:32px}
+    .kinds{grid-template-columns:1fr;margin-top:28px}
+    .kinds li{padding:14px 4px}
+    .kinds li+li{border-left:0;border-top:1px solid var(--lav-200)}
+    .enough{font-size:1.12rem;margin-top:32px}
+    .faq-more{font-size:.97rem}
+    .dark{padding-top:84px}
+    .dark .wave-top{height:44px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .path-line .progress{stroke-dashoffset:0!important}
+    .pcard,.js .reveal,.js .hero .rise{opacity:1;transform:none;animation:none}
+    .portrait::before,.portrait::after{animation:none}
+    html{scroll-behavior:auto}*{transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A877C2"/><stop offset="1" stop-color="#6C2D88"/></linearGradient></defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1-1.2 1.8.8c-.2 1-1 1.8-2 1.8A6.5 6.5 0 0 1 8 9c0-1 .8-1.8 1.8-2l.8 1.8z"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 30 30"><circle cx="15" cy="15" r="15" fill="#EDE4F7"/><path d="M6 18c3-4 6-4 9 0s6 4 9 0" fill="none" stroke="#6A4A8C" stroke-width="2" stroke-linecap="round"/><circle cx="15" cy="11" r="3.4" fill="#A98BCB"/></symbol>
+</svg>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Almora, torna all'inizio"><svg aria-hidden="true"><use href="#i-logo"/></svg>almora</a>
+    <button class="burger" id="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul id="menu">
+      <li><a href="#chi-siamo">Chi siamo</a></li>
+      <li><a href="#cosa-curiamo">Ti riconosci?</a></li>
+      <li><a href="#come-iniziare">Come iniziare</a></li>
+      <li><a href="#costi">Costi</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="portrait rise"><img src="https://sofiafenzidietista.it/images/foto-profilo.webp" alt="Dott.ssa Sofia Fenzi, dietista"></div>
+      <h1 class="rise">Dai disturbi alimentari<br> <i>si può guarire.</i></h1>
+      <p class="sub rise">Il cibo può tornare a essere solo cibo.</p>
+      <a class="btn rise" href="https://wa.me/393487348278?text=Ciao%20Sofia!%20Ho%20visto%20il%20sito%20di%20Almora%20e%20vorrei%20prenotare%20la%20videochiamata%20conoscitiva%20gratuita." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Prenota la videochiamata gratuita</a>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 C240 95 480 95 720 60 S1200 5 1440 45 L1440 90 L0 90 Z"/></svg>
+  </section>
+
+  <!-- CHI SIAMO -->
+  <section id="chi-siamo">
+    <div class="wrap">
+      <div class="about reveal">
+        <span class="kicker">Chi siamo</span>
+        <div class="about-lead">
+          <p class="intro">Se sei qui, forse mangiare è diventato un pensiero fisso, una fatica, una lotta.<em>Non sei sola, e non è colpa tua.</em></p>
+        </div>
+        <div class="about-body">
+          <p>Sono Sofia Fenzi, dietista specializzata in disturbi alimentari.</p>
+          <p>Ho creato Almora, un gruppo di professionisti specializzati in DCA, perché i disturbi alimentari si curano meglio quando <strong>corpo e mente vengono seguiti insieme</strong>, con un unico piano condiviso.</p>
+          <p class="where">In studio a Verona oppure online, da tutta Italia.</p>
+        </div>
+      </div>
+      <div class="duo">
+        <div class="card role nutri reveal">
+          <h3>Dietista</h3>
+          <p class="sub">Il rapporto con il cibo</p>
+          <p>Ti accompagna a tornare a mangiare con più serenità, <strong>senza diete e senza regole rigide.</strong></p>
+          <p>Insieme ricostruite pasti regolari, affrontate i cibi che fanno paura e imparate di nuovo ad ascoltare fame e sazietà.</p>
+        </div>
+        <div class="card role psico reveal d1">
+          <h3>Psicologa</h3>
+          <p class="sub">Emozioni e pensieri</p>
+          <p>Ti aiuta a capire <strong>cosa c'è dietro il rapporto con il cibo</strong>: emozioni difficili, pensieri sul corpo, bisogno di controllo.</p>
+          <p>Con lei trovi nuovi modi per stare meglio, così il cibo non deve più fare quel lavoro al posto tuo.</p>
+        </div>
+      </div>
+   </div>
+  </section>
+
+  <!-- TI RICONOSCI -->
+  <section class="soft" id="cosa-curiamo">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">Ti riconosci?</span>
+        <h2>A volte il disturbo <i>parla così</i></h2>
+      </div>
+      <div class="mind reveal" id="mind" role="img" aria-label="Pensieri tipici del disturbo: se inizio, non mi fermo, colpa, non me lo merito, il mio corpo non va bene, vergogna, devo compensare, solo cibi sicuri, non sono abbastanza grave, non posso, nessuno capirebbe, ormai tanto vale, devo meritarmelo, non davanti agli altri.">
+        <span class="b">Se inizio, non mi fermo</span>
+        <span class="b">Colpa</span>
+        <span class="b">Non me lo merito</span>
+        <span class="b">Il mio corpo non va bene</span>
+        <span class="b">Vergogna</span>
+        <span class="b">Devo compensare</span>
+        <span class="b">Solo cibi sicuri</span>
+        <span class="b">Non sono abbastanza grave</span>
+        <span class="b">Non posso</span>
+        <span class="b">Nessuno capirebbe</span>
+        <span class="b">Ormai tanto vale</span>
+        <span class="b">Devo meritarmelo</span>
+        <span class="b">Non davanti agli altri</span>
+      </div>
+      <p class="reframe reveal">Non è la tua voce: è quella del disturbo.</p>
+      <p class="enough reveal">Non serve una diagnosi: se il cibo ti fa soffrire, è già abbastanza per parlarne.</p>
+    </div>
+  </section>
+
+  <!-- COME INIZIARE -->
+  <section id="come-iniziare">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="kicker">Come iniziare</span>
+        <h2>Il tuo percorso, <i>passo dopo passo</i></h2>
+      </div>
+      <div class="path" id="path">
+        <svg class="path-line" aria-hidden="true"><path class="track"/><path class="progress" pathLength="1"/></svg>
+        <div class="pstep"><b class="dot">1</b><div><small>Il primo passo</small><h3>Videochiamata gratuita</h3><p>20 minuti con Sofia: mi racconti la tua storia e ti spiego come aiutarti.</p></div></div>
+        <div class="pstep right"><b class="dot">2</b><div><small>La scelta</small><h3>Decidiamo insieme</h3><p>Dietista, psicologa o entrambe: capiamo cosa serve a te.</p></div></div>
+        <div class="pstep"><b class="dot">3</b><div><small>L'inizio</small><h3>La prima seduta</h3><p>Con la professionista più adatta, per capire da dove partire.</p></div></div>
+        <div class="pstep right"><b class="dot">4</b><div><small>Il cammino</small><h3>Il percorso</h3><p>Un unico piano condiviso, in studio o online, ai tuoi tempi.</p></div></div>
+        <div class="pend">
+          <b class="dot big"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="2"/></svg></b>
+          <div class="pcard"><small>Il punto di arrivo</small><p>Il cibo può tornare a essere solo cibo. E tu torni a vivere.</p></div>
+        </div>
+      </div>
+
+      <div class="prices-head reveal" id="costi">
+        <span class="kicker">Quanto costa</span>
+        <h2>Prezzi chiari, <i>senza sorprese</i></h2>
+        <p class="prices-note" style="margin-top:12px">Ogni prezzo si riferisce a una singola seduta, in studio a Verona o online.</p>
+      </div>
+      <div class="prices">
+        <div class="pc nutri reveal">
+          <span class="chip">Nutrizione</span>
+          <h3>Seduta con la dietista</h3>
+          <p class="dur">60 minuti</p>
+          <p class="amount">70€</p>
+        </div>
+        <div class="pc psico reveal d1">
+          <span class="chip">Psicologia</span>
+          <h3>Seduta con la psicologa</h3>
+          <p class="dur">60 minuti</p>
+          <p class="amount">70€</p>
+        </div>
+        <div class="pc free reveal d2" id="prenota">
+          <span class="chip">Si parte da qui</span>
+          <h3>Videochiamata conoscitiva</h3>
+          <p class="dur">20 minuti con Sofia · senza impegno</p>
+          <p class="amount">Gratis</p>
+          <a class="btn" href="https://wa.me/393487348278?text=Ciao%20Sofia!%20Ho%20visto%20il%20sito%20di%20Almora%20e%20vorrei%20prenotare%20la%20videochiamata%20conoscitiva%20gratuita." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Prenota su WhatsApp</a>
+        </div>
+        <div class="tax reveal">
+          <b class="pct">19%</b>
+          <div>
+            <h3>Le sedute sono detraibili</h3>
+            <p>Sono spese sanitarie: con la fattura recuperi il 19% nella dichiarazione dei redditi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap narrow">
+      <div class="head reveal">
+        <span class="kicker">Domande frequenti</span>
+        <h2>Hai qualche <i>dubbio?</i></h2>
+      </div>
+      <div class="faq-list reveal">
+        <details><summary>Devo pesarmi?</summary><p>No. Se e quando sarà utile, si può fare senza che tu veda il numero.</p></details>
+        <details><summary>Mi darete una dieta?</summary><p>No. Lavoriamo per ridurre regole e restrizioni, non per aggiungerne.</p></details>
+        <details><summary>Devo seguire sia la dietista che la psicologa?</summary><p>L'approccio integrato è quello raccomandato per i disturbi alimentari, ma ne parliamo nella videochiamata gratuita e decidiamo insieme.</p></details>
+        <details><summary>Posso fare tutto online?</summary><p>Sì, in videochiamata su Google Meet da tutta Italia, allo stesso prezzo.</p></details>
+        <details><summary>Posso chiamare per mio figlio o mia figlia?</summary><p>Sì, molti genitori fanno il primo passo. Per i minorenni serve il consenso di un genitore.</p></details>
+        <details><summary>Quello che racconto resta riservato?</summary><p>Sì, siamo tenute al segreto professionale.</p></details>
+      </div>
+      <div class="faq-more reveal"><p>Non trovi la tua domanda?</p><a class="btn" href="https://wa.me/393487348278?text=Ciao%20Sofia!%20Ho%20visto%20il%20sito%20di%20Almora%20e%20avrei%20una%20domanda." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Scrivici su WhatsApp</a></div>
+    </div>
+  </section>
+
+  <!-- CONTATTI + FOOTER -->
+  <section class="dark" id="contatti">
+    <svg class="wave-top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 80 480 80 720 50 S1200 0 1440 35 L1440 80 L0 80 Z"/></svg>
+    <div class="wrap">
+      <div class="contacts-grid">
+        <h2>Contatti</h2>
+        <div class="contacts">
+          <div><small>WhatsApp e telefono</small><a href="https://wa.me/393487348278" target="_blank" rel="noopener">+39 348 7348278</a></div>
+          <div><small>Email</small><a href="mailto:sofiafenzidietista@gmail.com">sofiafenzidietista@gmail.com</a></div>
+          <div><small>Studio</small><a href="https://www.google.com/maps/search/?api=1&query=Via+Centro+15A+Verona" target="_blank" rel="noopener">Via Centro 15A, Verona</a></div>
+        </div>
+      </div>
+      <p class="sos">Se stai male in questo momento chiama il <b>112</b>. Ascolto gratuito e anonimo: <b>SOS Disturbi Alimentari 800 180 969</b>.</p>
+      <footer>
+        <a href="#top" class="logo light" aria-label="Almora, torna all'inizio"><svg aria-hidden="true"><use href="#i-logo"/></svg>almora</a>
+        <span>© 2026 Almora · Dott.ssa Sofia Fenzi, Dietista · P.IVA 04985100231 · <a href="https://instagram.com/sofiafenzi_dietista" target="_blank" rel="noopener">Instagram</a></span>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<script>
+  // header: diventa solido quando si scorre
+  const hdr = document.getElementById('hdr');
+  const onScrollHdr = () => hdr.classList.toggle('scrolled', scrollY > 20);
+
+  // menu ad hamburger
+  const burger = document.getElementById('burger');
+  const setMenu = open => {
+    hdr.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Chiudi il menu' : 'Apri il menu');
+  };
+  burger.addEventListener('click', () => setMenu(!hdr.classList.contains('open')));
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('click', e => { if (!hdr.contains(e.target)) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+  // comparsa morbida degli elementi
+  const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+
+  // pensieri del disturbo: parole fitte a forma di ovale
+  const mind = document.getElementById('mind');
+  const BIG = ["Se inizio, non mi fermo","Colpa","Non me lo merito","Il mio corpo non va bene","Vergogna","Devo compensare","Solo cibi sicuri","Non sono abbastanza grave","Non posso","Nessuno capirebbe","Ormai tanto vale","Devo meritarmelo","Non davanti agli altri"];
+  const SMALL = ["lunedì ricomincio","domani ricomincio","controllo","penso sempre al cibo","ho esagerato","devo resistere","regole","non ho fame","di nascosto","ho rovinato tutto","basta","cibi proibiti","solo un po'","perché l'ho fatto?","mai abbastanza","paura","troppo","non ce la faccio","tutti mi guardano","sono debole","dopo cena no","ancora","specchio","devo controllarmi","sgarro","non mi riconosco","domani","fame","non è il momento","sono sbagliata"];
+  let mindW = 0;
+  function drawMind(){
+    const W = mind.clientWidth;
+    if (!W || W === mindW) return;
+    mindW = W;
+    const mobile = innerWidth < 720;
+    const N = mobile ? 21 : 13;
+    let seed = 7, bi = 0, si = 0;
+    const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+    const tones = ['m', 's', 'f', 's', 'm', 'f'];
+    const hues = ['h1', 'h2', 'h3', 'h4'];
+    const spots = mobile ? [.5, .42, .58, .5, .45, .55] : [.5, .3, .7, .45, .65, .35];
+    mind.innerHTML = '';
+    const mk = (txt, cls) => {
+      const sp = document.createElement('span');
+      sp.className = cls; sp.textContent = txt;
+      if (rnd() < .45) sp.style.setProperty('--r', ((rnd() - .5) * 6).toFixed(1) + 'deg');
+      sp.style.animationDelay = (-rnd() * 5).toFixed(2) + 's';
+      sp.style.animationDuration = (4 + rnd() * 3).toFixed(2) + 's';
+      return sp;
+    };
+    for (let i = 0; i < N; i++) {
+      const t = (i + .5) / N * 2 - 1;
+      const w = Math.max(60, W * Math.sqrt(1 - t * t) * (.92 + rnd() * .12));
+      const row = document.createElement('div');
+      row.className = 'row';
+      row.style.width = Math.floor(w) + 'px';
+      mind.appendChild(row);
+      const middle = Math.sqrt(1 - t * t) >= (mobile ? .8 : .72);
+      let big = null;
+      if (middle && bi < BIG.length) {
+        big = mk(BIG[bi], 'b ' + hues[bi % hues.length]);
+        row.appendChild(big);
+        if (row.scrollWidth > row.clientWidth + 1) { row.removeChild(big); big = null; } else bi++;
+      }
+      let misses = 0;
+      while (misses < 6) {
+        const sp = mk(SMALL[si % SMALL.length], tones[(si + i) % tones.length]);
+        si++;
+        row.appendChild(sp);
+        if (row.scrollWidth > row.clientWidth + 1) { row.removeChild(sp); misses++; }
+        if (!mobile && big && bi < BIG.length && row.children.length === 3 && w > W * .8) {
+          const b2 = mk(BIG[bi], 'b ' + hues[bi % hues.length]); row.appendChild(b2);
+          if (row.scrollWidth > row.clientWidth + 1) row.removeChild(b2); else bi++;
+        }
+      }
+      if (big) {
+        row.removeChild(big);
+        const kids = [...row.children];
+        const at = Math.max(0, Math.min(kids.length, Math.round(kids.length * spots[i % spots.length])));
+        row.insertBefore(big, kids[at] || null);
+      }
+    }    mind.classList.add('drawn');
+  }
+
+  // sentiero: curve morbide tra i cerchi, si riempie scorrendo la pagina
+  const box = document.getElementById('path');
+  const dots = [...box.querySelectorAll('.dot')];
+  const card = box.querySelector('.pcard');
+  let marks = [];
+  function drawPath(){
+    const r = box.getBoundingClientRect();
+    const pts = dots.map(d => {
+      const b = d.getBoundingClientRect();
+      return [b.left + b.width / 2 - r.left, b.top + b.height / 2 - r.top];
+    });
+    let d = 'M' + pts[0];
+    for (let i = 1; i < pts.length; i++) {
+      const [x1, y1] = pts[i - 1], [x2, y2] = pts[i];
+      const s = Math.min(32, (y2 - y1) / 5), c = Math.max(24, (y2 - y1 - 2 * s) * .6);
+      d += ` L${x1},${y1 + s} C${x1},${y1 + s + c} ${x2},${y2 - s - c} ${x2},${y2 - s} L${x2},${y2}`;
+    }
+    box.querySelectorAll('.path-line path').forEach(p => p.setAttribute('d', d));
+    const total = pts[pts.length - 1][1] - pts[0][1];
+    marks = pts.map(p => (p[1] - pts[0][1]) / total);
+    progress();
+  }
+  function progress(){
+    const first = dots[0].getBoundingClientRect(), last = dots[dots.length - 1].getBoundingClientRect();
+    const y0 = first.top + first.height / 2, y1 = last.top + last.height / 2;
+    const f = Math.max(0, Math.min(1, (innerHeight * .62 - y0) / (y1 - y0)));
+    box.querySelector('.progress').style.strokeDashoffset = 1 - f;
+    dots.forEach((dot, i) => dot.classList.toggle('reached', f >= marks[i] - .001));
+    card.classList.toggle('reached', f >= .999);
+  }
+  drawMind(); drawPath(); onScrollHdr();
+  addEventListener('resize', drawMind);
+  addEventListener('resize', drawPath);
+  addEventListener('load', drawPath);
+  addEventListener('scroll', () => { progress(); onScrollHdr(); }, { passive: true });
+  document.fonts && document.fonts.ready.then(() => { mindW = 0; drawMind(); drawPath(); });
+</script>
+
+</body>
+</html>
