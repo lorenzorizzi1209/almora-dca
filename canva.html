@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
-<title>Apri in Canva</title>
+<title>Apri nell’app</title>
 <style>
 :root{color-scheme:dark}
 body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-content:center;gap:14px;padding:24px;box-sizing:border-box;background:#17181a;color:#ededee;font:17px/1.45 system-ui,sans-serif;text-align:center}
@@ -11,16 +11,21 @@ a{display:block;padding:18px 28px;border-radius:14px;text-decoration:none;font-w
 </style></head><body>
 <a id="app" hidden>Apri nell’app Canva</a>
 <a id="web" hidden>Continua sul web</a>
-<p id="msg" hidden>Link Canva mancante o non valido.</p>
+<p id="msg" hidden>Link mancante o non valido.</p>
 <script>
 (function(){
+  // unici siti accettati, ciascuno con la sua app Android
+  var APPS=[
+    {re:/(^|\.)canva\.(com|link)$/i,pkg:'com.canva.editor',nome:'Canva'},
+    {re:/^drive\.google\.com$/i,pkg:'com.google.android.apps.docs',nome:'Drive'}
+  ];
   var app=document.getElementById('app'),web=document.getElementById('web'),u=null;
   try{u=new URL(decodeURIComponent(location.hash.slice(1)))}catch(e){}
-  // accetta solo indirizzi di Canva
-  if(!u||u.protocol!=='https:'||!/(^|\.)canva\.(com|link)$/i.test(u.hostname)){document.getElementById('msg').hidden=false;return}
+  var a=u&&u.protocol==='https:'?APPS.filter(function(x){return x.re.test(u.hostname)})[0]:null;
+  if(!a){document.getElementById('msg').hidden=false;return}
   web.href=u.href;web.hidden=false;
   if(!/Android/i.test(navigator.userAgent)){location.replace(u.href);return}
-  app.href='intent://'+u.host+u.pathname+u.search+'#Intent;scheme=https;package=com.canva.editor;end';
+  app.href='intent://'+u.host+u.pathname+u.search+'#Intent;scheme=https;package='+a.pkg+';end';app.textContent='Apri nell’app '+a.nome;
   app.hidden=false;
   setTimeout(function(){location.href=app.href},150); // prova da solo; se il browser lo blocca resta il pulsante
 })();
